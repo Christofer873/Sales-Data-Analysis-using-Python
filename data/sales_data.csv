@@ -1,0 +1,11 @@
+Order_ID,Date,Product,Category,Quantity,Price
+1001,2024-01-05,Laptop,Electronics,2,70000
+1002,2024-01-10,Phone,Electronics,3,30000
+1003,2024-02-12,Headphones,Accessories,5,2000
+1004,2024-02-15,Mouse,Accessories,6,500
+1005,2024-03-01,Tablet,Electronics,2,25000
+1006,2024-03-05,Keyboard,Accessories,4,1500
+1007,2024-04-10,Phone,Electronics,2,30000
+1008,2024-04-15,Laptop,Electronics,1,70000
+1009,2024-05-05,Mouse,Accessories,8,500
+1010,2024-05-20,Tablet,Electronics,3,25000
